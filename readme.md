@@ -22,9 +22,9 @@
 
 ### 👨‍💻 Hakkımda
 
-* 🧠 **Discord ve MicUp** için hem **public** hem **private** botlar, ayrıca **CMD Tool** projeleri geliştiriyorum; otomasyon ve pratik çözümler üretmeyi seviyorum.
-* 🚀 Her gün yeni teknolojiler öğreniyor, mevcut altyapılarımı iyileştiriyorum.
-* 🎯 Temiz, hızlı ve sürdürülebilir koda odaklanıyorum.
+- 🧠 **Discord ve MicUp** için hem **public** hem **private** botlar, ayrıca **CMD Tool** projeleri geliştiriyorum; otomasyon ve pratik çözümler üretmeyi seviyorum.
+- 🚀 Her gün yeni teknolojiler öğreniyor, mevcut altyapılarımı iyileştiriyorum.
+- 🎯 Temiz, hızlı ve sürdürülebilir koda odaklanıyorum.
 
 ---
 
@@ -41,10 +41,16 @@
 
 ### 🛠️ Neler Yapıyorum?
 
-* **🤖 Discord Botları:** Public ve private (özel) botlar; otomasyon, sunucu yönetimi ve kişiye özel sistemler.
-* **🎙️ MicUp Botları (`kentrobey`):** Public ve private botlar; oda/topluluk otomasyonu ve özel entegrasyonlar.
-* **⌨️ CMD Toollar:** Terminal üzerinden hızlı çalışan otomasyon, kontrol ve yardımcı araçlar.
+- **🤖 Discord Botları:** Public ve private (özel) botlar; otomasyon, sunucu yönetimi ve kişiye özel sistemler.
+- **🎙️ MicUp Botları (`kentrobey`):** Public ve private botlar; oda/topluluk otomasyonu ve özel entegrasyonlar.
+- **⌨️ CMD Toollar:** Terminal üzerinden hızlı çalışan otomasyon, kontrol ve yardımcı araçlar.
 
+---
+
+### ⚡ Aktif Hizmetlerim
+
+Aktif hizmetlerimi ve güncel sistem örneklerini buradan görebilirsiniz:
+👉 **[github.com/kentrocan/aktif-hizmetler](https://github.com/kentrocan/aktif-hizmetler)**
 
 ---
 
