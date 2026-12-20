@@ -49,12 +49,17 @@
 
 ### ⚡ Aktif Hizmetlerim
 
-Aktif hizmetlerimi ve güncel sistem örneklerini buradan görebilirsiniz:
-👉 **[github.com/kentrocan/aktif-hizmetler](https://github.com/kentrocan/aktif-hizmetler)**
+Aktif hizmetlerimi, güncel bot sistemlerimi ve örnek görünümleri incelemek için:
+
+<p align="left">
+  <a href="https://github.com/kentrocan/aktif-hizmetler">
+    <img src="https://img.shields.io/badge/⚡_Aktif_Hizmetler_%26_Sistemler-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Aktif Hizmetler" />
+  </a>
+</p>
 
 ---
 
-### 🟢 Canlı Discord Durumum;
+### 🟢 Canlı Discord Durumum
 
 <p align="center">
   <a href="https://discord.com/users/692466311393181696" target="_blank">
@@ -67,11 +72,8 @@ Aktif hizmetlerimi ve güncel sistem örneklerini buradan görebilirsiniz:
 ### 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kentrocan&show_icons=true&theme=tokyonight" alt="Kentro GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kentrocan&theme=tokyonight" alt="Kentro GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kentrocan&show_icons=true&theme=tokyonight" alt="Kentro GitHub Stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kentrocan&theme=tokyonight" alt="Kentro GitHub Streak" height="165" />
 </p>
 
 <p align="center">
