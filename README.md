@@ -47,24 +47,10 @@
 
 ---
 
-### ⚡ Aktif Hizmetlerim &amp; Matrix Development
+### ⚡ Aktif Hizmetlerim 
 
-Aktif hizmetlerimi, güncel bot sistemlerimi ve topluluğumuzu incelemek için:
+Aktif hizmetlerimi incelemek için:
 
-<p align="center">
-  <a href="https://micup.gg/invite/c5DDWKLV" target="_blank">
-    <img src="assets/matrix-invite-card.svg" alt="Matrix Development Invite" width="432" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>🚀 Matrix Development</strong> — Özel MicUp botları, web geliştirme, otomasyon araçları, açık kaynak projeler ve aktif yazılım yardımlaşma sunucumuz!
-</p>
-
-<p align="center">
-  <a href="https://micup.gg/invite/c5DDWKLV" target="_blank">
-    <img src="https://img.shields.io/badge/🎙️_Matrix_Development'a_Katıl-00aaff?style=for-the-badge" alt="Matrix Development" />
-  </a>
   <a href="https://github.com/kentrocan/aktif-hizmetler">
     <img src="https://img.shields.io/badge/⚡_Aktif_Hizmetler_%26_Sistemler-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Aktif Hizmetler" />
   </a>
